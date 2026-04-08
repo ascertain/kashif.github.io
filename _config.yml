@@ -1,0 +1,22 @@
+title: "Mohammad Kashif"
+description: "Automation Specialist | AI & Agentic Workflows | DevOps & GCP Cloud"
+author: "Mohammad Kashif"
+email: mo.kashif@gmail.com
+url: "https://kashif.github.io"
+baseurl: ""
+
+github_username: ascertain
+linkedin_username: md-kashif
+
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
